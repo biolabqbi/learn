@@ -1,0 +1,14 @@
+Title,Description,Status,Priority,Labels,Assignee,DueDate,Estimate,BlockedBy
+Создать репозиторий на GitHub (private/public),"Инициализировать README, .gitignore (Python/Unity/LSL по необходимости), выбрать лицензию.",Backlog,High,"project,setup",,2025-09-29,1h,
+Создать GitHub Project (Kanban) для репозитория,"Проект → New project → Board. Добавить колонки: Backlog, To do, In progress (WIP 3), Review, Done.",Backlog,High,"project,kanban",,2025-09-29,30m,
+Настроить метки (labels) и приоритеты,"Добавить: High/Med/Low, type:bug/feature/chore/docs, area:ml/lsl/marketplace.",Backlog,Medium,"process,labels",,2025-09-29,30m,
+Шаблоны Issue и PR,"Добавить .github/ISSUE_TEMPLATE (bug_report.md, feature_request.md) и PULL_REQUEST_TEMPLATE.md.",Backlog,High,"process,templates",,2025-10-06,1h,
+Определить Definition of Ready / Done,"DoR: есть цель, критерии, данные. DoD: код, тесты, review, docs, demo.",Backlog,High,"process,quality",,2025-10-06,45m,
+"Импортировать существующие задачи (ML, LSL, Marketplace)","Собрать из чатов/доков, разложить по колонкам, тегировать.",Backlog,High,planning,,2025-10-06,2h,Создать GitHub Project (Kanban) для репозитория
+RGS‑UNet обучение: собрать запускаемый Colab-скрипт,"Цель: one-click train + сохранение best_rgs_unetlike.pth в Drive. Метрики: Dice/IoU, логирование.",Backlog,High,"ml,segmentation",,2025-10-06,1–2d,
+YOLOv8 ↔ COCO/YOLOv8 конвертер для аннотаций,"Структурировать код и README, добавить примеры и тесты.",Backlog,Medium,"ml,data",,2025-10-06,1d,
+HUD: Colorizer (LSL) — базовый функционал,Список объектов рядом → выбор → палитра → покраска. Документация и демо‑видео.,Backlog,High,"lsl,hud,feature",,2025-10-06,1–2d,
+Marketplace: карточка товара для HUD Colorizer,"Тексты, скриншоты, ключевые слова, цена, поддержка.",Backlog,Medium,"marketplace,docs",,2025-10-06,4h,HUD: Colorizer (LSL) — базовый функционал
+Документация CONTRIBUTING.md,"Гайд по веткам, коммит‑месседжам, код‑стайлу, review.",Backlog,Low,"docs,process",,2025-10-06,1h,
+Настроить автоматизацию (GitHub Actions),CI для линтинга/тестов; автозакрытие карточек при merge; проставление статусов.,Backlog,Medium,"ci,automation",,2025-10-06,2–4h,Создать репозиторий на GitHub (private/public)
+Создать Saved Views для проекта,"Board (канбан), Table (все поля), Timeline (по DueDate), Backlog (фильтр Status=Backlog).",Backlog,Low,"kanban,views",,2025-10-06,20m,Создать GitHub Project (Kanban) для репозитория
